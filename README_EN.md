@@ -41,6 +41,10 @@ error, it can be used for Chinese Pinyin and stroke input method.
 * electra
 
 
+## Demo
+* Online document check (no local setup, CPU MacBERT): [upload a Chinese document or paste paragraphs to list suspicious typo positions](https://socialistic.ai/en/skill/pycorrector-abee3f?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink) for manual review (uses the open-source MacBERT model, not the closed-source model behind the commercial web demo).
+
+
 ## Install
 * auto：pip install pycorrector
 * manual：
