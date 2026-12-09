@@ -73,6 +73,8 @@
 
 - HuggingFace demo: https://huggingface.co/spaces/shibing624/pycorrector
 
+- Document check demo（免装环境，整篇切句排查）: [上传文稿或粘贴段落，在线用 MacBERT 逐句列出可疑错字清单](https://socialistic.ai/zh/skill/pycorrector-abee3f?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)（基于开源 MacBERT CPU 路线，仅输出可疑位置供人工逐条确认，非官网未开源模型）
+
 ![](https://github.com/shibing624/pycorrector/blob/master/docs/hf.png)
 
 run example: [examples/macbert/gradio_demo.py](https://github.com/shibing624/pycorrector/blob/master/examples/macbert/gradio_demo.py) to see the demo:
